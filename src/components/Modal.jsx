@@ -21,7 +21,7 @@ const Modal = ({ isOpen, onClose, title, contentHTML }) => {
         <span className="close-btn" onClick={onClose}>&times;</span>
         <h2 id="modal-title" style={{ marginTop: 0 }}>{title}</h2>
         <div id="modal-body" dangerouslySetInnerHTML={{ __html: contentHTML }} />
-        <button className="close-btn" onClick={onClose}>Close</button>
+        <button className="modal-close-bottom" onClick={onClose}>Close</button>
       </div>
     </div>
   );

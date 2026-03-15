@@ -542,6 +542,19 @@ footer p{
   cursor: pointer;
 }
 
+.modal-close-bottom {
+  display: block;
+  margin: 1.5rem auto 0;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
 .project-desc {
   flex-grow: 1;
   margin-bottom: 1.5rem;

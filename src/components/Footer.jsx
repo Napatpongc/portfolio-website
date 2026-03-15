@@ -13,7 +13,7 @@ const Footer = () => {
           </ul>
         </div>
       </nav>
-      <p>2025 Napattarapong Chamchoy | Portfolio Website </p>   
+      <p>2026 Napattarapong Chamchoy | Portfolio Website </p>   
     </footer>
   );
 };

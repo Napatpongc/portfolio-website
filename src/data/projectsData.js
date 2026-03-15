@@ -1,6 +1,69 @@
 export const projectsData = [
   {
     id: 1,
+    title: "Intern Attendance Tracking Management System",
+    description: "A full stack attendance tracking system built during a cooperative internship at Bangkok Bank, featuring check-in/out, role-based permissions, and compensation reports.",
+    image: process.env.PUBLIC_URL + "/assets/projects/itams/img.png",
+    githubRepo: "",
+    modalTitle: "Intern Attendance Tracking Management System (IATMS)",
+    modalContent: `
+      <img src='${process.env.PUBLIC_URL}/assets/projects/itams/img.png' alt='IATMS Overview' style='width: 100%; border-radius: 10px; margin-bottom: 1rem;' />
+      <h3 style='margin-top:1rem; margin-bottom:0.5rem;'>Cooperative Internship – Bangkok Bank (Nov 2025 – Mar 2026)</h3>
+      <p style='margin-bottom:1rem;'>Cooperative Internship gaining practical experience in building software, designing systems, and collaborating with team members.</p>
+      <h3 style='margin-top:1rem; margin-bottom:0.5rem;'>Project Overview</h3>
+      <ul style='margin-bottom:1rem; padding-left:1.2rem; line-height:1.6;'>
+        <li>Completed a full <strong>SDLC</strong> project, from requirement analysis to deployment.</li>
+        <li>Developed a <strong>React</strong> and <strong>C# .NET MVC</strong> full stack application using <strong>Layered Architecture</strong>.</li>
+        <li>Designed <strong>SQL Server</strong> schema for attendance records and role-based permissions.</li>
+        <li>Features include check-in/check-out with GPS location, attendance history, compensation reports, user management, and holiday setup.</li>
+      </ul>
+      <h3 style='margin-top:1rem; margin-bottom:0.5rem;'>Screenshots</h3>
+      <div style='display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-bottom:1rem;'>
+        <div style='flex:1; min-width:45%;'>
+          <img src='${process.env.PUBLIC_URL}/assets/projects/itams/iatms2.png' alt='Check-In & Check-Out Page' style='width:100%; border-radius:10px; margin-bottom:0.5rem;' />
+          <p style='text-align:center; font-size:0.9rem; margin:0;'>Check-In & Check-Out with GPS Location</p>
+        </div>
+        <div style='flex:1; min-width:45%;'>
+          <img src='${process.env.PUBLIC_URL}/assets/projects/itams/iatms3.png' alt='Compensation Report' style='width:100%; border-radius:10px; margin-bottom:0.5rem;' />
+          <p style='text-align:center; font-size:0.9rem; margin:0;'>Compensation Report</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 2,
+    title: "Virtual TryOn Fashion Store",
+    description: "A mobile shopping app using React.js and Firebase, featuring clothing browsing, product details, a cart system, and AI Virtual TryOn previews.",
+    image: process.env.PUBLIC_URL + "/assets/projects/Virtual TryOn Fashion Store/image.png",
+    githubRepo: "",
+    modalTitle: "Virtual TryOn Fashion Store – Mobile App (Nov 2025)",
+    modalContent: `
+      <img src='${process.env.PUBLIC_URL}/assets/projects/Virtual TryOn Fashion Store/image.png' alt='Virtual TryOn Home' style='width:40%; display:block; margin:0 auto 1rem; border-radius:10px;' />
+      <h3 style='margin-top:1rem; margin-bottom:0.5rem;'>Project Overview</h3>
+      <ul style='margin-bottom:1rem; padding-left:1.2rem; line-height:1.6;'>
+        <li>Built a mobile shopping app using <strong>React.js</strong> and <strong>Firebase</strong>, featuring clothing browsing, product details, and a cart system.</li>
+        <li>Integrated an <strong>AI Virtual TryOn API</strong> to generate try-on previews from a user photo and selected items.</li>
+        <li>Version control managed via <strong>Git</strong>.</li>
+      </ul>
+      <h3 style='margin-top:1rem; margin-bottom:0.5rem;'>App Screenshots</h3>
+      <div style='display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-bottom:1rem;'>
+        <div style='width:30%; max-width:200px;'>
+          <img src='${process.env.PUBLIC_URL}/assets/projects/Virtual TryOn Fashion Store/image2.png' alt='Product Detail' style='width:100%; border-radius:10px; margin-bottom:0.5rem;' />
+          <p style='text-align:center; font-size:0.9rem; margin:0;'>Product Detail</p>
+        </div>
+        <div style='width:30%; max-width:200px;'>
+          <img src='${process.env.PUBLIC_URL}/assets/projects/Virtual TryOn Fashion Store/image4.png' alt='Virtual Try-On Upload' style='width:100%; border-radius:10px; margin-bottom:0.5rem;' />
+          <p style='text-align:center; font-size:0.9rem; margin:0;'>Virtual Try-On Upload</p>
+        </div>
+        <div style='width:30%; max-width:200px;'>
+          <img src='${process.env.PUBLIC_URL}/assets/projects/Virtual TryOn Fashion Store/image3.png' alt='Try-On Result' style='width:100%; border-radius:10px; margin-bottom:0.5rem;' />
+          <p style='text-align:center; font-size:0.9rem; margin:0;'>Try-On Result</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 3,
     title: "Image Restoration tool",
     description: "A tool for restoring deteriorated images using three appropriate machine learning models.",
     image: process.env.PUBLIC_URL + "/assets/projects/image-restoration/profile1.png",
@@ -26,7 +89,7 @@ export const projectsData = [
     `
   },
   {
-    id: 2,
+    id: 4,
     title: "Application Vehicle rental",
     description: "An app that allows vehicle rentals uses map data to determine the user's location.",
     image: process.env.PUBLIC_URL + "/assets/projects/mustode-bcar/picture/profile.png",
@@ -55,7 +118,7 @@ export const projectsData = [
     `
   },
   {
-    id: 3,
+    id: 5,
     title: "Smart Plant Care Project",
     description: "Smart IOT project takes care of plant growth. It uses cameras to predict leaf diseases and can provide fertilizers, medicines and water via wireless network.",
     image: process.env.PUBLIC_URL + "/assets/projects/iot-cannabit/picture/picture.jpg",
@@ -81,7 +144,7 @@ export const projectsData = [
     `
   },
   {
-    id: 4,
+    id: 6,
     title: "Cancer classification",
     description: "This project is about analyzing data on characteristics of cancer cell types and performing visualizations.",
     image: process.env.PUBLIC_URL + "/assets/projects/cancer/picture/picture.png",
@@ -104,7 +167,7 @@ export const projectsData = [
     `
   },
   {
-    id: 5,
+    id: 7,
     title: "Human detection",
     description: "The device detects humans using a camera and then uses AI to analyze and send alerts to mobile phones.",
     image: process.env.PUBLIC_URL + "/assets/projects/human-detection/picture/group.jpg",
@@ -141,7 +204,7 @@ export const projectsData = [
     `
   },
   {
-    id: 6,
+    id: 8,
     title: "measure CPU executiontime",
     description: "GUI window that tests and measures the performance of your computer and compares it with other computer.",
     image: process.env.PUBLIC_URL + "/assets/projects/measure-execution-time/picture/picture.png",
@@ -159,7 +222,7 @@ export const projectsData = [
     `
   },
   {
-    id: 7,
+    id: 9,
     title: "Calculate geometry & math practice",
     description: "GUI window calculates the area or volume of geometric shapes and can practice math.",
     image: process.env.PUBLIC_URL + "/assets/projects/caculate-geometry&math-practice/picture/picture.png",

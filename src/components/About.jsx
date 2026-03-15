@@ -24,7 +24,7 @@ const About = () => {
           <div className="text-container">
             <p>
               <br />
-              I am a computer engineering student, 21 years old who is interested in technology and programming.
+              I am a computer engineering student, 22 years old who is interested in technology and programming.
               I currently have basic programming skills and am constantly learning and improving myself.
               I love coding and always find time to improve myself.
               I am a responsible person and am always eager to learn new things.
